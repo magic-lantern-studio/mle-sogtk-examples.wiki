@@ -4,9 +4,8 @@ This page describes how to build SoGtk examples for the Ubuntu 22.04 LTS platfor
 
 Install the required tools and development libraries for SoGtk:
 
-The Coin 3D library can be found on Github in the [coin project](https://github.com/magic-lantern-studio/coin)
-
-The Coin SoGtk library is also located on Github under the [sogtk project](https://github.com/magic-lantern-studio/sogtk).
+* The Coin 3D library can be found on Github in the [coin project](https://github.com/magic-lantern-studio/coin)
+* The Coin SoGtk library is also located on Github under the [sogtk project](https://github.com/magic-lantern-studio/sogtk).
 
 # Download the Source
 
