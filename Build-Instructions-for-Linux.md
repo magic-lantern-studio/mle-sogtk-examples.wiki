@@ -2,11 +2,11 @@ This page describes how to build SoGtk examples for the Ubuntu 22.04 LTS platfor
 
 # Build Dependencies
 
-Install the required tools and development libraries:
+Install the required tools and development libraries for SoGtk:
 
-~~~~~
-sudo apt-get install git g++ mesa-common-dev libglu1-mesa-dev freeglut3-dev doxygen cmake
-~~~~~
+The Coin 3D library can be found on Github in the [coin project](https://github.com/magic-lantern-studio/coin)
+
+The Coin SoGtk library is also located on Github under the [sogtk project](https://github.com/magic-lantern-studio/sogtk).
 
 # Download the Source
 
