@@ -1,4 +1,4 @@
-This page describes how to build SoGtk examples for the Ubuntu 22.04 LTS platform. These instructions use the new CMake build environment.
+This page describes how to build SoGtk examples for the Ubuntu 22.04 LTS platform. These instructions use the CMake build environment.
 
 # Build Dependencies
 
@@ -17,3 +17,16 @@ git clone --recurse-submodules https://github.com/magic-lantern-studio/mle-sogtk
 ~~~~~
 
 The source tree will be cloned into the _mle-sogtk-examples_ directory. Also, the branch will be set to _main_, bringing in all the modifications made to support the Magic Lantern projects.
+
+#vRun CMake
+
+Use cmake to generate a build environment with UNIX Makefiles.
+
+~~~~~
+cmake -Hmle-sogtk-examples -Bmle_sogtk_examples_build -G "Unix Makefiles" -DCMAKE_BUILD_DEBUG=Release -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern -DCMAKE_PREFIX_PATH="/opt/MagicLantern"
+~~~~~
+
+This will create a coin_build directory containing the build Makefile hierarchy.
+
+>[!Note]
+> To make a Debug version of the build, use -DCMAKE_BUILD_TYPE=Debug
