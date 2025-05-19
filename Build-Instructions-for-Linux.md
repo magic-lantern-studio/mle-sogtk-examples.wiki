@@ -22,7 +22,7 @@ The source tree will be cloned into the _mle-sogtk-examples_ directory. Also, th
 Use cmake to generate a build environment with UNIX Makefiles.
 
 ~~~~~
-cmake -Hmle-sogtk-examples -Bmle_sogtk_examples_build -G "Unix Makefiles" -DCMAKE_BUILD_DEBUG=Release -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern -DCMAKE_PREFIX_PATH="/opt/MagicLantern"
+cmake -Hmle-sogtk-examples -Bmle_sogtk_examples_build -G "Unix Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern -DCMAKE_PREFIX_PATH="/opt/MagicLantern"
 ~~~~~
 
 This will create a _mle_sogtk_examples_build_ directory containing the build Makefile hierarchy.
