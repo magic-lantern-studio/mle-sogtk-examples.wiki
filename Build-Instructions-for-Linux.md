@@ -26,7 +26,7 @@ Use cmake to generate a build environment with UNIX Makefiles.
 cmake -Hmle-sogtk-examples -Bmle_sogtk_examples_build -G "Unix Makefiles" -DCMAKE_BUILD_DEBUG=Release -DCMAKE_INSTALL_PREFIX=/opt/MagicLantern -DCMAKE_PREFIX_PATH="/opt/MagicLantern"
 ~~~~~
 
-This will create a coin_build directory containing the build Makefile hierarchy.
+This will create a _mle_sogtk_examples_build_ directory containing the build Makefile hierarchy.
 
 >[!Note]
 > To make a Debug version of the build, use -DCMAKE_BUILD_TYPE=Debug
