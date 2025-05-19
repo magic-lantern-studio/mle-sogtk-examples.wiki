@@ -18,7 +18,7 @@ git clone --recurse-submodules https://github.com/magic-lantern-studio/mle-sogtk
 
 The source tree will be cloned into the _mle-sogtk-examples_ directory. Also, the branch will be set to _main_, bringing in all the modifications made to support the Magic Lantern projects.
 
-#vRun CMake
+#Run CMake
 
 Use cmake to generate a build environment with UNIX Makefiles.
 
