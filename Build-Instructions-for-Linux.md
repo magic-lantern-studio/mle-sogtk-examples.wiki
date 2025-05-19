@@ -30,3 +30,22 @@ This will create a _mle_sogtk_examples_build_ directory containing the build Mak
 
 >[!Note]
 > To make a Debug version of the build, use -DCMAKE_BUILD_TYPE=Debug
+
+# Build Examples
+
+Build the example applications, HelloCone:
+
+~~~~~
+cd mle_sogtk_examples_build
+make
+~~~~~
+
+# Install Examples
+
+To install the example applications and documentation, do the following:
+
+~~~~~
+make install
+~~~~~
+
+The examples will be installed in _/opt/MagicLantern/bin_. HTML pages are populated in the _/opt/MagicLantern/doc/mle_sogtk_examples_build/html_ directory. The manual pages are installed into /opt/MagicLantern/doc/mle_sogtk_examples_build/man.
