@@ -12,3 +12,15 @@ Currently this project contains one example:
 * HelloCone - Displays a red cone in a GTK-based window
 
 # Build Instructions
+
+Currently only the Linux platform is supported.
+
+## Linux Build Instructions
+
+The build instructions for the Linux platform can be found [here](https://github.com/magic-lantern-studio/mle-sogtk-examples/wiki/Build-Instructions-for-Linux).
+
+## Windows
+TBD
+
+## Macintosh Build Instructions
+TBD
